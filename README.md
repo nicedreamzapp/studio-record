@@ -107,3 +107,15 @@ The `backgrounds/` folder contains the virtual background images (Apple wallpape
 - No tests.
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/studio-record/cefbcf931175d30bee1039f10fb6266a21853f5f/assets/readme/s05-rule.svg" width="100%" alt="">
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->

@@ -116,6 +116,6 @@ The `backgrounds/` folder contains the virtual background images (Apple wallpape
 
 This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
 
-**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/studio-record/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
 
 <!-- ND-MORE:END -->
